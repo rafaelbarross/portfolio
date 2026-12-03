@@ -199,7 +199,7 @@ const CONTENT = {
         dates: "Oct 2024 - May 2025",
         active: true,
         description:
-          "[PreparaFlix](https://preparaflix.com.br) was developed through a research project at [Campus Arapiraca](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al). It aggregates courses from various fields, with video lessons on topics from the Portuguese and Mathematics syllabus of a public exam, plus mock tests, quizzes, and a leaderboard for participants.",
+          "[PreparaFlix](https://preparaflix.com.br) was developed through an extension project at [Campus Arapiraca](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al). It aggregates courses from various fields, with video lessons on topics from the Portuguese and Mathematics syllabus of a public exam, plus mock tests, quizzes, and a leaderboard for participants.",
         technologies: [
           "Next.js",
           "Typescript",
@@ -453,7 +453,7 @@ const CONTENT = {
         dates: "Out 2024 - Mai 2025",
         active: true,
         description:
-          "[PreparaFlix](https://preparaflix.com.br) foi desenvolvido por meio de um projeto de pesquisa do [Campus Arapiraca](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al). Agrupa cursos de várias áreas, com videoaulas, simulados, quizzes e ranking de acertos.",
+          "[PreparaFlix](https://preparaflix.com.br) foi desenvolvido por meio de um projeto de extensão do [Campus Arapiraca](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al). Agrupa cursos de várias áreas, com videoaulas, simulados, quizzes e ranking de acertos.",
         technologies: [
           "Next.js",
           "Typescript",
