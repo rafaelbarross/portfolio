@@ -79,12 +79,6 @@ const SHARED = {
         icon: Icons.x,
         navbar: false,
       },
-      Youtube: {
-        name: "Youtube",
-        url: "https://dub.sh/dillion-youtube",
-        icon: Icons.youtube,
-        navbar: false,
-      },
       email: {
         name: "Send Email",
         url: "mailto:rafaelbarros.contact@gmail.com",
@@ -102,36 +96,12 @@ const CONTENT = {
     description:
       "Software Engineer. Always persistent. I love unraveling problems and creating solutions!",
     summary:
-      "Software Engineer with 4+ years of experience building modern web applications — from internal tools and institutional systems to product-oriented platforms. I work with React, Next.js, Node.js and TypeScript, focusing on clean architecture, component design and REST API integration. Currently working at [Edge Innovation Center](https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all) as a Full Stack Developer. Previously worked for 3+ years as Frontend Developer at [DIT](https://www.linkedin.com/company/dit-ifal). Creator of [Agendime](https://agendime.com.br), a scheduling SaaS built from scratch. Currently pursuing a Bachelor's in Information Systems at [IFAL](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al).",
+      "Software Engineer with 4+ years of experience building modern web applications — from internal tools and institutional systems to product-oriented platforms. I work with React, Next.js, Node.js and TypeScript, focusing on clean architecture, component design and REST API integration. Currently working at Fábrica de Heróis as a Full Stack Developer. Previously a Full Stack Developer at [Edge Innovation Center](https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all), a Frontend Engineer at Nex Tecnologia and, for 3+ years, a Frontend Developer at [DIT](https://www.linkedin.com/company/dit-ifal). Creator of Agendime, a scheduling SaaS built from scratch. Currently pursuing a Bachelor's in Information Systems at [IFAL](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al).",
     navbar: [
       { href: "/", icon: HomeIcon, label: "Home" },
       { href: "/blog", icon: BookOpen, label: "Blog" },
     ],
     work: [
-      {
-        company: "Centro de Inovação Edge",
-        href: "https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all",
-        badges: ["Internship"],
-        location: "Arapiraca, Alagoas, Brazil · Remote",
-        title: "Full Stack Developer",
-        logoUrl: "/EDGE.jpg",
-        start: "Feb 2026",
-        end: null,
-        description:
-          "Working as Full Stack Developer at Edge Innovation Center, contributing to end-to-end software development — building and maintaining backend APIs, developing modern frontend interfaces, and delivering mobile applications within R&D initiatives focused on innovation.",
-      },
-      {
-        company: "Nex Tecnologia LTDA",
-        href: "",
-        badges: ["Freelance"],
-        location: "Arapiraca, Alagoas, Brazil · Remote",
-        title: "Frontend Engineer",
-        logoUrl: "",
-        start: "Aug 2025",
-        end: null,
-        description:
-          "Frontend Engineer responsible for building and evolving Arena Clash, focused on delivering a fast, scalable, and maintainable web experience. Worked with product and design to transform requirements into polished UI features, ensuring high performance, accessibility, and consistent UX across all devices.",
-      },
       {
         company: "Fábrica de Heróis",
         href: "",
@@ -145,6 +115,30 @@ const CONTENT = {
           "Full Stack Developer responsible for building and maintaining a training management platform. Worked with Next.js, TypeScript, React Hook Form, Zod, TanStack Query and Tailwind CSS on the frontend, following Clean Architecture and domain-driven design principles.",
       },
       {
+        company: "Centro de Inovação Edge",
+        href: "https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all",
+        badges: ["Internship"],
+        location: "Arapiraca, Alagoas, Brazil · Remote",
+        title: "Full Stack Developer",
+        logoUrl: "/EDGE.jpg",
+        start: "Feb 2026",
+        end: "Nov 2026",
+        description:
+          "Worked as Full Stack Developer at Edge Innovation Center, contributing to end-to-end software development — building and maintaining backend APIs, developing modern frontend interfaces, and delivering mobile applications within R&D initiatives focused on innovation.",
+      },
+      {
+        company: "Nex Tecnologia LTDA",
+        href: "",
+        badges: ["Freelance"],
+        location: "Arapiraca, Alagoas, Brazil · Remote",
+        title: "Frontend Engineer",
+        logoUrl: "",
+        start: "Aug 2025",
+        end: "Nov 2026",
+        description:
+          "Frontend Engineer responsible for building and evolving Arena Clash, focused on delivering a fast, scalable, and maintainable web experience. Worked with product and design to transform requirements into polished UI features, ensuring high performance, accessibility, and consistent UX across all devices.",
+      },
+      {
         company: "DIT",
         href: "https://www.linkedin.com/company/dit-ifal",
         badges: ["Internship"],
@@ -152,9 +146,9 @@ const CONTENT = {
         title: "Frontend Web Developer",
         logoUrl: "/DIT.jpeg",
         start: "Mar 2023",
-        end: null,
+        end: "Nov 2026",
         description:
-          "Working as Frontend Developer at DIT since March 2023, leading the development of modern web applications using React, Next.js, Vite.js and TypeScript. Key contributions include implementing new business features, REST API integration and consumption, and developing responsive interfaces focused on performance and accessibility.",
+          "Worked as Frontend Developer at DIT, leading the development of modern web applications using React, Next.js, Vite.js and TypeScript. Key contributions included implementing new business features, REST API integration and consumption, and developing responsive interfaces focused on performance and accessibility.",
       },
     ],
     education: [
@@ -178,11 +172,11 @@ const CONTENT = {
     projects: [
       {
         title: "Agendime",
-        href: "https://agendime.com.br",
+        href: "",
         dates: "Dec 2024 - Jan 2025",
         active: true,
         description:
-          "[Agendime](https://agendime.com.br) is a SaaS being developed to revolutionize the way freelancers and small businesses manage their scheduling. The project was born from identifying a clear market need: a simple and efficient solution to automate the scheduling process, eliminating dependence on WhatsApp and spreadsheets.",
+          "Agendime is a SaaS built to improve the way freelancers and small businesses manage their scheduling. The project was born from identifying a clear market need: a simple and efficient solution to automate the scheduling process, eliminating dependence on WhatsApp and spreadsheets.",
         technologies: [
           "Next.js",
           "React.js",
@@ -195,13 +189,7 @@ const CONTENT = {
           "Shadcn UI",
           "Magic UI",
         ],
-        links: [
-          {
-            type: "Website",
-            href: "https://agendime.com.br/",
-            icon: <Icons.globe className="size-3" />,
-          },
-        ],
+        links: [],
         image: "/projects/agendime.png",
         video: "",
       },
@@ -362,36 +350,12 @@ const CONTENT = {
     description:
       "Software Engineer. Sempre persistente. Gosto de desvendar problemas e criar soluções!",
     summary:
-      "Software Engineer com mais de 4 anos de experiência construindo aplicações web modernas — de ferramentas internas e sistemas institucionais a plataformas orientadas a produto. Trabalho com React, Next.js, Node.js e TypeScript, com foco em arquitetura limpa, design de componentes e integração com APIs REST. Atualmente atuando no [Centro de Inovação Edge](https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all) como Full Stack Developer. Anteriormente trabalhei por 3+ anos como Frontend Developer no [DIT](https://www.linkedin.com/company/dit-ifal). Criador do [Agendime](https://agendime.com.br), SaaS de agendamentos desenvolvido do zero. Cursando Bacharelado em Sistemas de Informação no [IFAL](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al).",
+      "Software Engineer com mais de 4 anos de experiência construindo aplicações web modernas — de ferramentas internas e sistemas institucionais a plataformas orientadas a produto. Trabalho com React, Next.js, Node.js e TypeScript, com foco em arquitetura limpa, design de componentes e integração com APIs REST. Atualmente atuando na Fábrica de Heróis como Full Stack Developer. Anteriormente fui Full Stack Developer no [Centro de Inovação Edge](https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all), Frontend Engineer na Nex Tecnologia e, por 3+ anos, Frontend Developer no [DIT](https://www.linkedin.com/company/dit-ifal). Criador do Agendime, SaaS de agendamentos desenvolvido do zero. Cursando Bacharelado em Sistemas de Informação no [IFAL](https://www.linkedin.com/school/instituto-federal-de-alagoas-if-al).",
     navbar: [
       { href: "/", icon: HomeIcon, label: "Home" },
       { href: "/blog", icon: BookOpen, label: "Blog" },
     ],
     work: [
-      {
-        company: "Centro de Inovação Edge",
-        href: "https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all",
-        badges: ["Estágio"],
-        location: "Arapiraca, Alagoas, Brasil · Remoto",
-        title: "Full Stack Developer",
-        logoUrl: "/EDGE.jpg",
-        start: "fev 2026",
-        end: null,
-        description:
-          "Atuando como Full Stack Developer no Centro de Inovação Edge, contribuindo para o desenvolvimento de software ponta a ponta — construindo e mantendo APIs backend, desenvolvendo interfaces frontend modernas e entregando aplicações mobile dentro de iniciativas de P&D focadas em inovação.",
-      },
-      {
-        company: "Nex Tecnologia LTDA",
-        href: "",
-        badges: ["Freelance"],
-        location: "Arapiraca, Alagoas, Brasil · Remoto",
-        title: "Frontend Engineer",
-        logoUrl: "",
-        start: "ago 2025",
-        end: null,
-        description:
-          "Frontend Engineer responsável por construir e evoluir o Arena Clash, com foco em entregar uma experiência web rápida, escalável e de fácil manutenção. Trabalhei com produto e design para transformar requisitos em features de UI polidas, garantindo alta performance, acessibilidade e UX consistente em todos os dispositivos.",
-      },
       {
         company: "Fábrica de Heróis",
         href: "",
@@ -405,6 +369,30 @@ const CONTENT = {
           "Full Stack Developer responsável por construir e manter uma plataforma de gestão de treinamentos. Atuei com Next.js, TypeScript, React Hook Form, Zod, TanStack Query e Tailwind CSS no frontend, seguindo Clean Architecture e princípios de domain-driven design.",
       },
       {
+        company: "Centro de Inovação Edge",
+        href: "https://www.linkedin.com/company/edge-inovacao/posts/?feedView=all",
+        badges: ["Estágio"],
+        location: "Arapiraca, Alagoas, Brasil · Remoto",
+        title: "Full Stack Developer",
+        logoUrl: "/EDGE.jpg",
+        start: "fev 2026",
+        end: "nov 2026",
+        description:
+          "Atuei como Full Stack Developer no Centro de Inovação Edge, contribuindo para o desenvolvimento de software ponta a ponta — construindo e mantendo APIs backend, desenvolvendo interfaces frontend modernas e entregando aplicações mobile dentro de iniciativas de P&D focadas em inovação.",
+      },
+      {
+        company: "Nex Tecnologia LTDA",
+        href: "",
+        badges: ["Freelance"],
+        location: "Arapiraca, Alagoas, Brasil · Remoto",
+        title: "Frontend Engineer",
+        logoUrl: "",
+        start: "ago 2025",
+        end: "nov 2026",
+        description:
+          "Frontend Engineer responsável por construir e evoluir o Arena Clash, com foco em entregar uma experiência web rápida, escalável e de fácil manutenção. Trabalhei com produto e design para transformar requisitos em features de UI polidas, garantindo alta performance, acessibilidade e UX consistente em todos os dispositivos.",
+      },
+      {
         company: "DIT",
         href: "https://www.linkedin.com/company/dit-ifal",
         badges: ["Estágio"],
@@ -412,9 +400,9 @@ const CONTENT = {
         title: "Frontend Web Developer",
         logoUrl: "/DIT.jpeg",
         start: "mar 2023",
-        end: null,
+        end: "nov 2026",
         description:
-          "Atuando como Desenvolvedor Front-end no DIT desde março de 2023, lidero o desenvolvimento de aplicações web modernas utilizando React, Next.js, Vite.js e TypeScript. Minhas contribuições principais incluem a implementação de novas funcionalidades para o negócio, integração e consumo de APIs REST, e desenvolvimento de interfaces responsivas com foco em desempenho e acessibilidade.",
+          "Atuei como Desenvolvedor Front-end no DIT, liderando o desenvolvimento de aplicações web modernas utilizando React, Next.js, Vite.js e TypeScript. Minhas contribuições principais incluíram a implementação de novas funcionalidades para o negócio, integração e consumo de APIs REST, e desenvolvimento de interfaces responsivas com foco em desempenho e acessibilidade.",
       },
     ],
     education: [
@@ -438,11 +426,11 @@ const CONTENT = {
     projects: [
       {
         title: "Agendime",
-        href: "https://agendime.com.br",
+        href: "",
         dates: "Dez 2024 - Jan 2025",
         active: true,
         description:
-          "[Agendime](https://agendime.com.br) é um SaaS que se desenvolve para revolucionar a forma como profissionais autônomos e pequenas empresas gerenciam seus agendamentos. O projeto nasceu da identificação de uma necessidade clara no mercado: uma solução simples e eficiente para automatizar o processo de agendamentos, eliminando a dependência do WhatsApp e planilhas.",
+          "Agendime é um SaaS criado para melhorar a forma como profissionais autônomos e pequenas empresas gerenciam seus agendamentos. O projeto nasceu da identificação de uma necessidade clara no mercado: uma solução simples e eficiente para automatizar o processo de agendamentos, eliminando a dependência do WhatsApp e planilhas.",
         technologies: [
           "Next.js",
           "React.js",
@@ -455,13 +443,7 @@ const CONTENT = {
           "Shadcn UI",
           "Magic UI",
         ],
-        links: [
-          {
-            type: "Website",
-            href: "https://agendime.com.br/",
-            icon: <Icons.globe className="size-3" />,
-          },
-        ],
+        links: [],
         image: "/projects/agendime.png",
         video: "",
       },
