@@ -1,4 +1,5 @@
 import { Dock, DockIcon } from "@/components/magicui/dock";
+import { localePath } from "@/i18n/routing";
 import { LanguageSwitcher } from "@/components/language-switcher";
 import { ModeToggle } from "@/components/mode-toggle";
 import { Separator } from "@/components/ui/separator";
@@ -24,7 +25,7 @@ export default function Navbar({ locale }: NavbarProps) {
         {DATA.navbar.map((item) => (
           <Tooltip key={item.href}>
             <TooltipTrigger asChild>
-              <Link href={locale === "pt" ? `/pt${item.href}` : item.href}>
+              <Link href={localePath(locale, item.href)}>
                 <DockIcon className="rounded-3xl cursor-pointer size-full bg-background p-0 text-muted-foreground hover:text-foreground hover:bg-muted backdrop-blur-3xl border border-border transition-colors">
                   <item.icon className="size-full rounded-sm overflow-hidden object-contain" />
                 </DockIcon>

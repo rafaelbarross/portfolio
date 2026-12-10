@@ -4,6 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { paginate, normalizePage } from "@/lib/pagination";
 import { ChevronRight } from "lucide-react";
+import { localePath, type AppLocale } from "@/i18n/routing";
 
 export const metadata: Metadata = {
   title: "Blog",
@@ -47,7 +48,7 @@ export default async function BlogPage({
     pageSize: PAGE_SIZE,
   });
 
-  const blogBase = locale === "pt" ? "/pt/blog" : "/blog";
+  const blogBase = localePath(locale as AppLocale, "/blog");
 
   return (
     <section id="blog">

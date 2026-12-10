@@ -3,7 +3,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { getResumeData } from "@/data/resume";
-import { routing } from "@/i18n/routing";
+import { localePath, routing, type AppLocale } from "@/i18n/routing";
 import type { Metadata } from "next";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
@@ -31,7 +31,7 @@ export async function generateMetadata({
     openGraph: {
       title: DATA.name,
       description: DATA.description,
-      url: DATA.url,
+      url: `${DATA.url}${localePath(locale as AppLocale)}`,
       siteName: DATA.name,
       locale: locale === "pt" ? "pt_BR" : "en_US",
       type: "website",

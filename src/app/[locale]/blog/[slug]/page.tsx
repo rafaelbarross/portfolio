@@ -1,6 +1,7 @@
 import { allPosts } from "content-collections";
 import { formatDate } from "@/lib/utils";
 import { DATA } from "@/data/resume";
+import { localePath, type AppLocale } from "@/i18n/routing";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { MDXContent } from "@content-collections/mdx/react";
@@ -50,7 +51,7 @@ export async function generateMetadata({
       description,
       type: "article",
       publishedTime,
-      url: `${DATA.url}/blog/${slug}`,
+      url: `${DATA.url}${localePath(locale as AppLocale, `/blog/${slug}`)}`,
       ...(image && { images: [{ url: `${DATA.url}${image}` }] }),
     },
     twitter: {
@@ -78,7 +79,7 @@ export default async function Blog({
     notFound();
   }
 
-  const blogBase = locale === "pt" ? "/pt/blog" : "/blog";
+  const blogBase = localePath(locale as AppLocale, "/blog");
   const previousPost = currentIndex > 0 ? sortedPosts[currentIndex - 1] : null;
   const nextPost = currentIndex < sortedPosts.length - 1 ? sortedPosts[currentIndex + 1] : null;
   const getSlug = (p: (typeof sortedPosts)[0]) => p._meta.path.replace(/\.mdx$/, "");
@@ -93,7 +94,7 @@ export default async function Blog({
     image: post.image
       ? `${DATA.url}${post.image}`
       : `${DATA.url}/blog/${slug}/opengraph-image`,
-    url: `${DATA.url}/blog/${slug}`,
+    url: `${DATA.url}${localePath(locale as AppLocale, `/blog/${slug}`)}`,
     author: {
       "@type": "Person",
       name: DATA.name,

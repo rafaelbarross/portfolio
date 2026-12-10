@@ -1,6 +1,7 @@
 "use client";
 
 import { usePathname, useRouter } from "next/navigation";
+import { localePath, stripLocale } from "@/i18n/routing";
 
 interface LanguageSwitcherProps {
   locale: "en" | "pt";
@@ -12,13 +13,7 @@ export function LanguageSwitcher({ locale }: LanguageSwitcherProps) {
 
   function toggle() {
     const next = locale === "en" ? "pt" : "en";
-    let newPath: string;
-    if (locale === "pt") {
-      newPath = pathname.replace(/^\/pt/, "") || "/";
-    } else {
-      newPath = `/pt${pathname}`;
-    }
-    router.push(newPath);
+    router.push(localePath(next, stripLocale(pathname)));
   }
 
   return (
