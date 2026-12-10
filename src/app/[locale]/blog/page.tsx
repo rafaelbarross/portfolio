@@ -5,20 +5,22 @@ import type { Metadata } from "next";
 import { paginate, normalizePage } from "@/lib/pagination";
 import { ChevronRight } from "lucide-react";
 import { localePath, type AppLocale } from "@/i18n/routing";
+import { OG_COPY, ogLocale } from "@/lib/og-image";
 
-export const metadata: Metadata = {
-  title: "Blog",
-  description: "Thoughts on software development, life, and more.",
-  openGraph: {
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ locale: string }>;
+}): Promise<Metadata> {
+  const { locale } = await params;
+  const description = OG_COPY[ogLocale(locale)].blogDescription;
+  return {
     title: "Blog",
-    description: "Thoughts on software development, life, and more.",
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Blog",
-    description: "Thoughts on software development, life, and more.",
-  },
-};
+    description,
+    openGraph: { title: "Blog", description },
+    twitter: { card: "summary_large_image", title: "Blog", description },
+  };
+}
 
 const PAGE_SIZE = 5;
 const BLUR_FADE_DELAY = 0.04;
@@ -60,9 +62,7 @@ export default async function BlogPage({
           </span>
         </h1>
         <p className="text-sm text-muted-foreground mb-8">
-          {locale === "pt"
-            ? "Pensamentos sobre desenvolvimento de software, vida e muito mais."
-            : "My thoughts on software development, life, and more."}
+          {OG_COPY[ogLocale(locale)].blogDescription}
         </p>
       </BlurFade>
 
